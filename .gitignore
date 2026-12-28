@@ -16,3 +16,9 @@ frontend/.dart_tool/
 
 # Editor
 .vscode/
+
+# Model / build artifacts
+*.pth
+ml_models/
+build/
+.dart_tool/
